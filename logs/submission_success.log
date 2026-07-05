@@ -1,0 +1,6 @@
+2026-07-05 20:22:52 INFO Sending BUY MARKET order for BTCUSDT (qty=0.01)
+2026-07-05 20:22:52 INFO Received response for BTCUSDT MARKET order: {'orderId': 19338571171, 'symbol': 'BTCUSDT', 'status': 'NEW', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'type': 'MARKET', 'side': 'BUY'}
+2026-07-05 20:22:52 INFO Order Success
+2026-07-05 20:52:44 INFO Sending BUY LIMIT order for BTCUSDT (qty=0.01, price=65000.0)
+2026-07-05 20:52:44 INFO Received response for BTCUSDT LIMIT order: {'orderId': 19345209045, 'symbol': 'BTCUSDT', 'status': 'NEW', 'price': '65000.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'type': 'LIMIT', 'side': 'BUY'}
+2026-07-05 20:52:44 INFO Order Success

@@ -1,0 +1,4 @@
+python-binance==1.0.19
+typer==0.12.5
+click==8.1.7
+python-dotenv==1.0.1
